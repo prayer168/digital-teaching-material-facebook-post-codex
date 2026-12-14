@@ -1,5 +1,7 @@
 ---
 name: digital-teaching-material-facebook-post-codex
+metadata:
+  version: 1.0.0
 description: >-
   Build, complete, revise, verify, publish, and share accurate interactive digital teaching materials, and generate one-click-copy bilingual Traditional Chinese and English Facebook posts with verified link-preview thumbnails. Use when Codex must turn an HTML/Vite/CSS/JS scaffold or existing lesson into classroom-ready教材; research factual content; create precise instructional visuals, animations, simulations, quizzes, or interactions; verify desktop/tablet/mobile behavior; version or deploy a lesson; produce a 臉書文, Facebook post, FB post, caption, launch post, social copy, 一鍵複製臉書文, Open Graph thumbnail, or project-sharing text; or when the user says「收工」to trigger the complete GitHub Pages, social-preview, and bilingual Facebook-post handoff workflow.
 ---
